@@ -1,4 +1,5 @@
 import { CountryStat, SortKey, SortOrder } from '@/types';
+import { footballStats } from '@/lib/data';
 import { ChevronUp, ChevronDown, ChevronsUpDown } from 'lucide-react';
 import clsx from 'clsx';
 
@@ -147,5 +148,3 @@ export default function StatsTable({ data, sortKey, sortOrder, onSort, maxWins }
     </div>
   );
 }
-
-import { footballStats } from '@/lib/data';
